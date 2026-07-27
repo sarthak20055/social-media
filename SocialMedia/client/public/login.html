@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In - SocialSphere</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-logo">SocialSphere</div>
+      <p class="auth-tagline">Welcome back. Log in to continue.</p>
+
+      <div class="form-error hidden" id="formError"></div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="identifier">Username or Email</label>
+          <input type="text" id="identifier" placeholder="e.g. alice or alice@example.com" required autocomplete="username" />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-gradient btn-block">Log In</button>
+      </form>
+
+      <div class="auth-switch">
+        Don't have an account? <a href="/register.html">Sign up</a>
+      </div>
+
+      <div class="demo-hint">
+        <strong>Demo accounts</strong> (after running <code>npm run seed</code>):<br />
+        alice / bob / carol / dave / emma — password: <code>password123</code>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

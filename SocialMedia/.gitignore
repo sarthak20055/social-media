@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Uploaded files (keep folder structure, ignore actual uploads)
+server/uploads/posts/*
+server/uploads/profiles/*
+!server/uploads/posts/.gitkeep
+!server/uploads/profiles/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
